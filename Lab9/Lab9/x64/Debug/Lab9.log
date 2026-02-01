@@ -1,0 +1,55 @@
+﻿Сборка начата 25.11.2025 19:58:49.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "x64\Debug\Lab9.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\Lab9.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt Lab9.cpp
+         Lab9.cpp
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(22,58): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         with
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         [
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:             _Ty=int
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         ]
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(79,18): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(107,18): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         with
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         [
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:             _Ty=int
+D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         ]
+     1>D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(229,21): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы АИСД\Lab9\x64\Debug\Lab9.exe" /INCREMENTAL /ILK:"x64\Debug\Lab9.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы АИСД\Lab9\x64\Debug\Lab9.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы АИСД\Lab9\x64\Debug\Lab9.lib" /MACHINE:X64 x64\Debug\Lab9.obj
+         Lab9.vcxproj -> D:\Уник\Лабы\Лабы АИСД\Lab9\x64\Debug\Lab9.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\Lab9.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\Lab9.tlog\Lab9.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(22,58): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         with
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         [
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:             _Ty=int
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(56,65): warning C4267:         ]
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(79,18): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(107,18): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         with
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         [
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:             _Ty=int
+       D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(129,74): warning C4267:         ]
+         D:\Уник\Лабы\Лабы АИСД\Lab9\Lab9\Lab9.cpp(229,21): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+
+    Предупреждений: 6
+    Ошибок: 0
+
+Прошло времени 00:00:01.28
